@@ -10,4 +10,5 @@ public class DemoEsCqrsAxonApplication {
         SpringApplication.run(DemoEsCqrsAxonApplication.class, args);
     }
 
+
 }
